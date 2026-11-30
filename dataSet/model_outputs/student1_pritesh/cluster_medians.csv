@@ -1,0 +1,5 @@
+cluster,Year_of_Construction,total_floor_area,UValueWall,UValueRoof,UValueWindow,HSMainSystemEfficiency,BerRating
+0,2022.0,110.6,0.18,0.14,1.23,440.67,38.18
+1,2003.0,75.1,0.55,0.13,2.2,91.1,159.56
+2,1950.0,89.42,1.93,0.95,2.91,90.2,311.8
+3,1970.0,133.54,0.52,0.34,2.2,90.6,153.73

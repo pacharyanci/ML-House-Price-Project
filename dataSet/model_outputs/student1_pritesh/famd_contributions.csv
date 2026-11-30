@@ -1,0 +1,29 @@
+variable,0,1,2,3,4
+Year_of_Construction,0.139,0.004,0.026,0.005,0.003
+total_floor_area,0.002,0.324,0.098,0.001,0.002
+UValueWall,0.152,0.002,0.022,0.048,0.0
+UValueRoof,0.114,0.017,0.051,0.08,0.002
+UValueWindow,0.142,0.026,0.008,0.001,0.026
+HSMainSystemEfficiency,0.113,0.124,0.104,0.012,0.002
+DwellingTypeDescr_Basement Dwelling,0.0,0.0,0.001,0.04,0.053
+DwellingTypeDescr_Detached house,0.0,0.069,0.129,0.05,0.074
+DwellingTypeDescr_End of terrace house,0.0,0.012,0.041,0.039,0.003
+DwellingTypeDescr_Ground-floor apartment,0.003,0.036,0.001,0.03,0.23
+DwellingTypeDescr_Maisonette,0.002,0.0,0.01,0.006,0.078
+DwellingTypeDescr_Mid-floor apartment,0.022,0.133,0.025,0.027,0.088
+DwellingTypeDescr_Mid-terrace house,0.004,0.008,0.121,0.001,0.104
+DwellingTypeDescr_Semi-detached house,0.012,0.056,0.059,0.016,0.015
+DwellingTypeDescr_Top-floor apartment,0.0,0.042,0.014,0.024,0.07
+sh_main_fuel_Bottled LPG,0.0,0.0,0.0,0.003,0.0
+sh_main_fuel_Electricity,0.087,0.01,0.025,0.07,0.01
+sh_main_fuel_Heating Oil,0.013,0.019,0.025,0.122,0.085
+sh_main_fuel_Mains Gas,0.037,0.001,0.008,0.11,0.022
+sh_main_fuel_Manufactured Smokeless Fuel,0.004,0.0,0.015,0.186,0.017
+sh_main_fuel_Solid Multi-Fuel,0.0,0.0,0.0,0.0,0.003
+sh_main_fuel_Wood Pellets (bulk supply for,0.0,0.0,0.0,0.0,0.001
+VentilationMethod_Bal.whole mech.vent heat recvr,0.056,0.023,0.078,0.102,0.04
+VentilationMethod_Bal.whole mech.vent no heat re,0.0,0.0,0.004,0.01,0.036
+VentilationMethod_Natural vent.,0.028,0.003,0.001,0.008,0.002
+VentilationMethod_Pos input vent.- loft,0.0,0.001,0.0,0.003,0.001
+VentilationMethod_Pos input vent.- outside,0.0,0.0,0.0,0.007,0.032
+VentilationMethod_Whole house extract vent.,0.069,0.089,0.13,0.0,0.0

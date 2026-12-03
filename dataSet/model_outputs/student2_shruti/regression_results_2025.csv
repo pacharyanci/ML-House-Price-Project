@@ -1,0 +1,4 @@
+model,MAE,RMSE,MedAE,R2,adjusted_R2
+Linear Regression,32.519,50.033,22.801,0.016,0.003
+ElasticNet without text,32.468,49.729,22.808,0.028,0.015
+ElasticNet with text,31.086,48.227,21.169,0.086,
